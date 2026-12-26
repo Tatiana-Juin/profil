@@ -113,7 +113,7 @@ a:focus-visible {
   color: var(--pink);
   font-family: Consolas, "Courier New", monospace;
   font-size: clamp(1.05rem, 4vw, 1.3rem);
-  font-weight: 700;
+  /* font-weight: 700; */
 }
 
 .social-list {
@@ -183,7 +183,7 @@ a:focus-visible {
   margin: 0 0 0.6rem;
   font-family: Consolas, "Courier New", monospace;
   font-size: clamp(1.05rem, 4.5vw, 1.35rem);
-  font-weight: 700;
+  font-weight: 900;
 }
 
 .app-card p {
